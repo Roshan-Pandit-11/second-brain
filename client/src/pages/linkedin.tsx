@@ -46,7 +46,7 @@ export function LinkedinDashboard() {
       {loading ? <div className=' flex justify-center items-center mt-10'>
         <h1 className='font-semibold text-3xl text-gray-500'>Loading...</h1>
       </div> : (datas.length !== 0) ? <div className='grid grid-cols-1  md:grid-cols-2 lg:grid-cols-3 justify-center justify-items-center'>
-        {datas.map(({type , link , title , _id}) => <Card link={link} id={_id} type={type} title={title} /> )}
+        {datas.map(({type , link , title , _id}) => <Card key={Math.random()} link={link} id={_id} type={type} title={title} /> )}
       </div> : <div>
         <h1 className='font-semibold text-3xl text-red-400  flex justify-center items-center'>You don't have any Linkedin Notes</h1>
         </div>}

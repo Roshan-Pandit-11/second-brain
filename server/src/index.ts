@@ -10,7 +10,7 @@ const app = express() ;
 app.use(express.json()) ;
 
 let corsOptions = {
-  "origin": "http://localhost:5173",
+  "origin": "https://second-brain-notepad.netlify.app",
   "methods": "GET,HEAD,PUT,PATCH,POST,DELETE",
   "preflightContinue": false,
   "optionsSuccessStatus": 204
